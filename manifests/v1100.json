@@ -1,0 +1,99 @@
+{
+    "revision": [
+        1102,
+        1100
+    ],
+    "assetBundleList": [
+        {
+            "id": 58066,
+            "name": "sud_music_toy_hsm-019",
+            "size": 1993,
+            "crc": 4266675961,
+            "dependencies": [
+                58303
+            ],
+            "state": "UPDATE",
+            "md5": "7e5abd5ad4d149995bf8d4c2c3fa7041",
+            "objectName": "UqYZml",
+            "generation": "1798103308598131",
+            "uploadVersionId": 202050
+        },
+        {
+            "id": 58067,
+            "name": "sud_music_select_hsm-019",
+            "size": 1998,
+            "crc": 1910130584,
+            "dependencies": [
+                58303
+            ],
+            "state": "UPDATE",
+            "md5": "a4fa1ff9ae19d2a6d6d6ecd8870e7305",
+            "objectName": "hA1mNN",
+            "generation": "1798103308596980",
+            "uploadVersionId": 202050
+        }
+    ],
+    "resourceList": [
+        {
+            "id": 5477,
+            "name": "mov_mv_mv-029_1080p.mp4",
+            "size": 14041271,
+            "state": "UPDATE",
+            "md5": "928f6b7c8c12c6ad876bdf179d6961c7",
+            "objectName": "LhOjH2",
+            "generation": "1798082591913571",
+            "uploadVersionId": 202050
+        },
+        {
+            "id": 5478,
+            "name": "mov_mv_mv-028.mp4",
+            "size": 7183600,
+            "state": "UPDATE",
+            "md5": "c5427e54602723b15c65bbcbb8d05e01",
+            "objectName": "qMdNQb",
+            "generation": "1798082591819557",
+            "uploadVersionId": 202050
+        },
+        {
+            "id": 5479,
+            "name": "mov_mv_mv-029.mp4",
+            "size": 7653247,
+            "state": "UPDATE",
+            "md5": "a8be18fb9600a291e3f5b60b4f6b0b9c",
+            "objectName": "1h1J7S",
+            "generation": "1798082591678044",
+            "uploadVersionId": 202050
+        },
+        {
+            "id": 5480,
+            "name": "mov_mv_mv-027_1080p.mp4",
+            "size": 13335986,
+            "state": "UPDATE",
+            "md5": "f5d7c74e5f350f3526a20f3b0347673d",
+            "objectName": "W5XiOt",
+            "generation": "1798082591943727",
+            "uploadVersionId": 202050
+        },
+        {
+            "id": 5481,
+            "name": "mov_mv_mv-028_1080p.mp4",
+            "size": 13114233,
+            "state": "UPDATE",
+            "md5": "492824143855410366e5a2cb6c6f4e07",
+            "objectName": "UwmyLP",
+            "generation": "1798082591879440",
+            "uploadVersionId": 202050
+        },
+        {
+            "id": 5482,
+            "name": "mov_mv_mv-027.mp4",
+            "size": 7528790,
+            "state": "UPDATE",
+            "md5": "33aa5aad89588ab675489f5554205a7d",
+            "objectName": "ZZD2ZL",
+            "generation": "1798082591818786",
+            "uploadVersionId": 202050
+        }
+    ],
+    "urlFormat": "https://d2ilil7yh5oi1v.cloudfront.net/solis-{v}-{type}/{o}?generation={g}&alt=media"
+}

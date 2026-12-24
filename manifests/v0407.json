@@ -1,6 +1,6 @@
 {
     "revision": [
-        1097,
+        1102,
         407
     ],
     "assetBundleList": [
@@ -161869,6 +161869,34 @@
             "uploadVersionId": 202050
         },
         {
+            "id": 58066,
+            "name": "sud_music_toy_hsm-019",
+            "size": 1993,
+            "crc": 4266675961,
+            "dependencies": [
+                58303
+            ],
+            "state": "UPDATE",
+            "md5": "7e5abd5ad4d149995bf8d4c2c3fa7041",
+            "objectName": "UqYZml",
+            "generation": "1798103308598131",
+            "uploadVersionId": 202050
+        },
+        {
+            "id": 58067,
+            "name": "sud_music_select_hsm-019",
+            "size": 1998,
+            "crc": 1910130584,
+            "dependencies": [
+                58303
+            ],
+            "state": "UPDATE",
+            "md5": "a4fa1ff9ae19d2a6d6d6ecd8870e7305",
+            "objectName": "hA1mNN",
+            "generation": "1798103308596980",
+            "uploadVersionId": 202050
+        },
+        {
             "id": 58068,
             "name": "mov_adv_main_04_15_06_movie-05",
             "size": 5663520,
@@ -163065,6 +163093,128 @@
             "md5": "707f61b9578b659e9fd001ad4113806f",
             "objectName": "ic0mjm",
             "generation": "1794418121460086",
+            "uploadVersionId": 202050
+        },
+        {
+            "id": 58303,
+            "name": "sud_music_short_hsm-019",
+            "size": 2222235,
+            "crc": 3671757381,
+            "state": "UPDATE",
+            "md5": "cf5aeee304aadf07f1c0103420c25440",
+            "objectName": "ppc3Xx",
+            "generation": "1797934439810235",
+            "uploadVersionId": 202050
+        },
+        {
+            "id": 58304,
+            "name": "sud_music_short_moon-012",
+            "size": 2211369,
+            "crc": 796469547,
+            "state": "UPDATE",
+            "md5": "fc55e1b3cbbc22720e9187368e146156",
+            "objectName": "WudbNG",
+            "generation": "1797934439939881",
+            "uploadVersionId": 202050
+        },
+        {
+            "id": 58306,
+            "name": "sud_music_short_sun-010",
+            "size": 2086918,
+            "crc": 4235346575,
+            "state": "UPDATE",
+            "md5": "e80f02d7ee90506dee03c87b55f4ec5c",
+            "objectName": "QC2wVw",
+            "generation": "1798081726086473",
+            "uploadVersionId": 202050
+        },
+        {
+            "id": 58310,
+            "name": "img_music_jacket_hsm-019",
+            "size": 238347,
+            "crc": 3899908498,
+            "state": "UPDATE",
+            "md5": "97cb85cac400a9b82718aa396631f189",
+            "objectName": "pFYxjU",
+            "generation": "1797993350041582",
+            "uploadVersionId": 202050
+        },
+        {
+            "id": 58311,
+            "name": "img_music_jacket_sun-010",
+            "size": 189075,
+            "crc": 936131355,
+            "state": "UPDATE",
+            "md5": "1ee4c8aeac0df464247fa922286dedf0",
+            "objectName": "t5ClPf",
+            "generation": "1797993350009535",
+            "uploadVersionId": 202050
+        },
+        {
+            "id": 58314,
+            "name": "img_music_jacket_moon-012",
+            "size": 191928,
+            "crc": 3863068756,
+            "state": "UPDATE",
+            "md5": "7c8db716e6a1720315c6c7af77cc3d1c",
+            "objectName": "zWEETC",
+            "generation": "1797993350020937",
+            "uploadVersionId": 202050
+        },
+        {
+            "id": 58318,
+            "name": "sud_music_select_sun-010",
+            "size": 2000,
+            "crc": 1784226050,
+            "dependencies": [
+                58306
+            ],
+            "state": "UPDATE",
+            "md5": "4fb416239ea2e1b2490625056009785d",
+            "objectName": "6OYha2",
+            "generation": "1798103308597468",
+            "uploadVersionId": 202050
+        },
+        {
+            "id": 58319,
+            "name": "sud_music_select_moon-012",
+            "size": 2002,
+            "crc": 3884521319,
+            "dependencies": [
+                58304
+            ],
+            "state": "UPDATE",
+            "md5": "aa9a3818c1eb3cb0875e2865059537a1",
+            "objectName": "Awn3CU",
+            "generation": "1798081725805928",
+            "uploadVersionId": 202050
+        },
+        {
+            "id": 58320,
+            "name": "sud_music_toy_moon-012",
+            "size": 1999,
+            "crc": 3994318433,
+            "dependencies": [
+                58304
+            ],
+            "state": "UPDATE",
+            "md5": "0a7ab692fe2ca1498fa48f90aedd1838",
+            "objectName": "XnhoQM",
+            "generation": "1798103308597461",
+            "uploadVersionId": 202050
+        },
+        {
+            "id": 58321,
+            "name": "sud_music_toy_sun-010",
+            "size": 2002,
+            "crc": 3255034635,
+            "dependencies": [
+                58306
+            ],
+            "state": "UPDATE",
+            "md5": "e656256944c5bc015f7c7989fa7c5506",
+            "objectName": "QRw3Up",
+            "generation": "1798103308552062",
             "uploadVersionId": 202050
         }
     ],
@@ -179417,6 +179567,66 @@
             "md5": "63eb48ffefd43aa35336bed6a0f76adc",
             "objectName": "ze2qJA",
             "generation": "1794400419485793",
+            "uploadVersionId": 202050
+        },
+        {
+            "id": 5477,
+            "name": "mov_mv_mv-029_1080p.mp4",
+            "size": 14041271,
+            "state": "UPDATE",
+            "md5": "928f6b7c8c12c6ad876bdf179d6961c7",
+            "objectName": "LhOjH2",
+            "generation": "1798082591913571",
+            "uploadVersionId": 202050
+        },
+        {
+            "id": 5478,
+            "name": "mov_mv_mv-028.mp4",
+            "size": 7183600,
+            "state": "UPDATE",
+            "md5": "c5427e54602723b15c65bbcbb8d05e01",
+            "objectName": "qMdNQb",
+            "generation": "1798082591819557",
+            "uploadVersionId": 202050
+        },
+        {
+            "id": 5479,
+            "name": "mov_mv_mv-029.mp4",
+            "size": 7653247,
+            "state": "UPDATE",
+            "md5": "a8be18fb9600a291e3f5b60b4f6b0b9c",
+            "objectName": "1h1J7S",
+            "generation": "1798082591678044",
+            "uploadVersionId": 202050
+        },
+        {
+            "id": 5480,
+            "name": "mov_mv_mv-027_1080p.mp4",
+            "size": 13335986,
+            "state": "UPDATE",
+            "md5": "f5d7c74e5f350f3526a20f3b0347673d",
+            "objectName": "W5XiOt",
+            "generation": "1798082591943727",
+            "uploadVersionId": 202050
+        },
+        {
+            "id": 5481,
+            "name": "mov_mv_mv-028_1080p.mp4",
+            "size": 13114233,
+            "state": "UPDATE",
+            "md5": "492824143855410366e5a2cb6c6f4e07",
+            "objectName": "UwmyLP",
+            "generation": "1798082591879440",
+            "uploadVersionId": 202050
+        },
+        {
+            "id": 5482,
+            "name": "mov_mv_mv-027.mp4",
+            "size": 7528790,
+            "state": "UPDATE",
+            "md5": "33aa5aad89588ab675489f5554205a7d",
+            "objectName": "ZZD2ZL",
+            "generation": "1798082591818786",
             "uploadVersionId": 202050
         }
     ],

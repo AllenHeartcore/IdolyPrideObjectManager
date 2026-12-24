@@ -1,0 +1,38 @@
+{
+    "revision": [
+        1102,
+        1101
+    ],
+    "assetBundleList": [
+        {
+            "id": 58066,
+            "name": "sud_music_toy_hsm-019",
+            "size": 1993,
+            "crc": 4266675961,
+            "dependencies": [
+                58303
+            ],
+            "state": "UPDATE",
+            "md5": "7e5abd5ad4d149995bf8d4c2c3fa7041",
+            "objectName": "UqYZml",
+            "generation": "1798103308598131",
+            "uploadVersionId": 202050
+        },
+        {
+            "id": 58067,
+            "name": "sud_music_select_hsm-019",
+            "size": 1998,
+            "crc": 1910130584,
+            "dependencies": [
+                58303
+            ],
+            "state": "UPDATE",
+            "md5": "a4fa1ff9ae19d2a6d6d6ecd8870e7305",
+            "objectName": "hA1mNN",
+            "generation": "1798103308596980",
+            "uploadVersionId": 202050
+        }
+    ],
+    "resourceList": [],
+    "urlFormat": "https://d2ilil7yh5oi1v.cloudfront.net/solis-{v}-{type}/{o}?generation={g}&alt=media"
+}
